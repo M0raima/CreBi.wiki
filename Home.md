@@ -1,7 +1,7 @@
 # CReBI : **C**ontenedor de **Re**siduos **B**iológicos **I**nteligente
 
 <div align="center">
-  <img src="https://github.com/user-attachments/assets/b90ef5c5-2b6d-4419-a5a8-d4a10b3087bb" alt="texto" width="300">
+  <img src="https://github.com/user-attachments/assets/00ab8b4e-2131-4aa3-9f30-56d5f1d9239a" alt="CReBI IoT" width="300">
 </div>
 
 ***
