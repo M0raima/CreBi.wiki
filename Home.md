@@ -3,3 +3,32 @@
 <div align="center">
   <img src="https://github.com/user-attachments/assets/b90ef5c5-2b6d-4419-a5a8-d4a10b3087bb" alt="texto" width="300">
 </div>
+
+***
+## Nombre del grupo: Uvigo 1
+## Nombre de la solución IoT: CReBI
+## Miembros del grupo:
+* CEO: JGA
+* PBL
+* JCHR
+***
+
+| Nº FUNC | FUNCIONALIDADES                                                                 | SENSOR                                                                 | UNIDADES |
+|:------:|----------------------------------------------------------------------------------|------------------------------------------------------------------------|:--------:|
+| 1 | Aviso visual de ocupación 100% | LED RGB | 1 |
+| 2 | Apertura automática de tapa por proximidad | Sensor ultrasonidos o infrarrojos para medir distancias (~0,5 m) | 1 |
+| 2 | Apertura automática de tapa por proximidad | Módulo de relé | 1 |
+| 2 | Apertura automática de tapa por proximidad | Lector RFID | 1 |
+| 3 | Detección de tapa cerrada | Sensor Collision | 1 |
+| 4 | Apertura alternativa mediante pulsador | Sensor Digital Push Button | 1 |
+| 5 | Nivel de ocupación [25% - 50% - 75%] | 8x8 LED | 1 |
+| 5 | Nivel de ocupación [25% - 50% - 75%] | Sensor de ultrasonidos | 1 |
+| 6 | Aviso de tiempo máximo de almacenamiento superado desde la primera inserción | LED blanco | 1 |
+| 7 | Medida de temperatura exterior | Sensor de temperatura | 2 |
+| 8 | Medida de temperatura interior | — | — |
+| 9 | Medida de humedad exterior | Sensor de humedad | 2 |
+| 10 | Medida de humedad interior | — | — |
+| 11 | Detección del desplazamiento del contenedor | Sensor Triaxial Digital Acceleration Tilt | 1 |
+| 12 | Estadísticas de uso por franja horaria (ocupación, apertura de tapa, tª, humedad, presión) a servidor | Conexión a ThingSpeak | — |
+
+***
