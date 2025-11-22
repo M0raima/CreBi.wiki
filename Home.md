@@ -13,7 +13,10 @@
 * JCHR
 ***
 ## Idea V1.0 (23/11/2025):
-CReBI es un contenedor inteligente para residuos biológicos pensado para reforzar la seguridad y la trazabilidad en centros sanitarios. Su tapa se abre sola al detectar proximidad y autorización mediante RFID, con opción de apertura por pulsador y verificación de cierre. Controla la ocupación por niveles y la señala con indicadores LED, avisando al llegar al 100% y cuando se excede el tiempo máximo de almacenamiento según requerimientos. Además, registra la temperatura y humedad tanto interior como exterior al contenedor, detecta desplazamientos del contenedor y envía datos a ThingSpeak para su procesamiento. Podría crearse una red de CReBis de respaldo que se comunican entre sí mediante IR para asegurar la continuidad del servicio ante imprevistos.
+<div style="text-align: justify;">
+CReBI es un contenedor inteligente para residuos biológicos pensado para reforzar la seguridad y la trazabilidad en centros sanitarios. Su tapa se abre sola al detectar proximidad y autorización mediante RFID, con opción de apertura por pulsador y verificación de cierre. Controla la ocupación por niveles y la señala con indicadores LED, avisando al llegar al 100% y cuando se excede el tiempo máximo de almacenamiento según requerimientos. Además, registra la temperatura y humedad tanto interior como exterior al contenedor, detecta desplazamientos del contenedor y envía datos a ThingSpeak para su procesamiento. Podría crearse una red de CReBis de respaldo que se comuniquen entre sí para asegurar la continuidad del servicio ante imprevistos.
+</div>
+
 ***
 ## Previsión de sensores/actuadores:
 
