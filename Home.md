@@ -36,6 +36,6 @@
 | 11 | Detección del desplazamiento del contenedor | Sensor Triaxial Digital Acceleration Tilt | 1 |
 | 12 | Habilitación de contenedor de backup | Receptor Digital IR | 1 |
 | 12 | Habilitación de contenedor de backup | Transmisor Digital IR | 1 |
-| 13 | Estadísticas de uso por franja horaria (ocupación, apertura de tapa, tª, humedad, presión) a servidor | Conexión a ThingSpeak | — |
+| 13 | Estadísticas de uso por franja horaria (ocupación, apertura de tapa,detección de cierre, Tª, humedad, desplazamiento) a servidor | Conexión a ThingSpeak | — |
 
 ***
