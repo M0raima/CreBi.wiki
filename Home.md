@@ -17,7 +17,7 @@
 ***
 ## Previsión de sensores/actuadores:
 
-| Nº FUNC | FUNCIONALIDADES                                                                 | SENSOR                                                                 | UNIDADES |
+| Nº FUNC. | FUNCIONALIDAD                                                                  | SENSOR                                                                 | UNIDADES |
 |:------:|----------------------------------------------------------------------------------|------------------------------------------------------------------------|:--------:|
 | 1 | Aviso visual de ocupación 100% | LED RGB | 1 |
 | 2 | Apertura automática de tapa por proximidad | Sensor ultrasonidos o infrarrojos para medir distancias (~0,5 m) | 1 |
