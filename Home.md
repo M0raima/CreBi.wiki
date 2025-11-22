@@ -22,6 +22,7 @@
 | 1 | Aviso visual de ocupación 100% | LED RGB | 1 |
 | 2 | Apertura automática de tapa por proximidad | Sensor ultrasonidos o infrarrojos para medir distancias (~0,5 m) | 1 |
 | 2 | Apertura automática de tapa por proximidad | Módulo de relé | 1 |
+| 2 | Apertura automática de tapa por proximidad | Micro servo | 1 |
 | 2 | Apertura automática de tapa por proximidad | Lector RFID | 1 |
 | 3 | Detección de tapa cerrada | Sensor Collision | 1 |
 | 4 | Apertura alternativa mediante pulsador | Sensor Digital Push Button | 1 |
@@ -33,6 +34,8 @@
 | 9 | Medida de humedad exterior | Sensor de humedad | 2 |
 | 10 | Medida de humedad interior | — | — |
 | 11 | Detección del desplazamiento del contenedor | Sensor Triaxial Digital Acceleration Tilt | 1 |
-| 12 | Estadísticas de uso por franja horaria (ocupación, apertura de tapa, tª, humedad, presión) a servidor | Conexión a ThingSpeak | — |
+| 12 | Habilitación de contenedor de backup | Receptor Digital IR | 1 |
+| 12 | Habilitación de contenedor de backup | Transmisor Digital IR | 1 |
+| 13 | Estadísticas de uso por franja horaria (ocupación, apertura de tapa, tª, humedad, presión) a servidor | Conexión a ThingSpeak | — |
 
 ***
