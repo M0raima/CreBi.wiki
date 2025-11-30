@@ -11,9 +11,17 @@ Para la implementación de los mismos se sigue el método alternativo a MyDevice
 
 ![P1_Tarea02_Implementacion](https://github.com/user-attachments/assets/d7d09002-d59a-4dc5-a852-eb40e59fcacc)
 
+![P1_Tarea02_Implementacion_2](https://github.com/user-attachments/assets/119728f6-dd1b-4274-af5a-4603ad8c5689)
+
 ***
 
 3. Integración de un dashboard
+
+Se integra un dashboard a modo de ejemplo para la monitorización de la temperatura de la sala y la monitorización de la temperatura interna del CReBI.
+
+
+![P1_Tarea03_Dashboard](https://github.com/user-attachments/assets/4ffd1d93-9240-48ed-aaa4-b23cf655a321)
+
 
 ***
 
