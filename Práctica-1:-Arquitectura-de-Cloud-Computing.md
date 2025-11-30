@@ -6,6 +6,11 @@
 
 2. Implementación de la arquitectura
 
+Se implementan en FlowFuse los 10 dispositivos de entrada con ID: 1, 2, 5, 6, 8, 10, 11, 12, 13 y 14.
+Para la implementación de los mismos se sigue el método alternativo a MyDevices.
+
+![P1_Tarea02_Implementacion](https://github.com/user-attachments/assets/d7d09002-d59a-4dc5-a852-eb40e59fcacc)
+
 ***
 
 3. Integración de un dashboard
