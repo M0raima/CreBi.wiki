@@ -55,6 +55,6 @@ Posteriormente añadimos un nodo Debug y comprobamos que se reciben correctament
 
 ***
 
-# **5. Previsión de sensores/actuadores**
+# **5. Previsión de sensores/actuadores (30/11/2025)**
 
 ![Sensores_actuadores_definitivos](https://github.com/user-attachments/assets/2611019c-89a0-4405-a26a-101202a262e4)
