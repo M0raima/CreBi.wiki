@@ -17,8 +17,9 @@ Su función es transportar los datos entre los contenedores y la nube usando la 
 Es la parte que está en la nube. Aquí funciona el software de gestión y los servicios IoT.
 En esta capa se recogen, guardan y analizan los datos. Se gestionan los dispositivos y se podrían usar servicios de terceros.
 
-Capa de aplicación y usuarios:
+* Capa de aplicación y usuarios:
 Los usuarios entran desde el ordenador, tablet o móvil a las aplicaciones web (paneles, dashboards, informes) que están en la nube. Desde ahí pueden ver el estado de los contenedores, cambiar configuraciones y tomar decisiones.
+
 ***
 
 2. Implementación de la arquitectura
