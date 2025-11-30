@@ -2,22 +2,22 @@
 
 <img width="1053" height="811" alt="Arquitectura_CReBI drawio" src="https://github.com/user-attachments/assets/706345d3-3490-44f2-aeda-a95efe9595b5" />
 
-* Capa de dispositivos:
+* **Capa de dispositivos:**
 Son los propios contenedores CReBI con sus sensores y actuadores: infrarrojos, RFID, relés, micro-servo, ultrasonidos, LEDs, sensores de temperatura y humedad, acelerómetro, etc.
 Se encargan de medir lo que pasa (si hay alguien, si la tapa está abierta, nivel de llenado, temperatura, movimientos…) y de hacer acciones (abrir/cerrar tapa, encender luces de aviso).
 
-* Capa Edge:
+* **Capa Edge:**
 Centro de gestión local al que se conectan los contenedores. En esta capa se pueden filtrar y resumir los datos antes de mandarlos a la nube y también tomar decisiones automáticas prefijadas independientemente de Internet.
 
-* Capa de red
+* **Capa de red:**
 Une la parte Edge con Internet a través del router.
 Su función es transportar los datos entre los contenedores y la nube usando la red disponible (Wi-Fi, cable, etc.).
 
-* Capa Cloud:
+* **Capa Cloud:**
 Es la parte que está en la nube. Aquí funciona el software de gestión y los servicios IoT.
 En esta capa se recogen, guardan y analizan los datos. Se gestionan los dispositivos y se podrían usar servicios de terceros.
 
-* Capa de aplicación y usuarios:
+* **Capa de aplicación y usuarios:**
 Los usuarios entran desde el ordenador, tablet o móvil a las aplicaciones web (paneles, dashboards, informes) que están en la nube. Desde ahí pueden ver el estado de los contenedores, cambiar configuraciones y tomar decisiones.
 
 ***
