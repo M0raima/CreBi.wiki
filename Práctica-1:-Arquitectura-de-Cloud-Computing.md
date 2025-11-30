@@ -22,6 +22,8 @@ Se integra un dashboard a modo de ejemplo para la monitorización de la temperat
 
 ![P1_Tarea03_Dashboard](https://github.com/user-attachments/assets/4ffd1d93-9240-48ed-aaa4-b23cf655a321)
 
+![P1_Tarea03_Dashboard_2](https://github.com/user-attachments/assets/c5eadf54-d824-4b02-bf20-b875668a2056)
+
 
 ***
 
