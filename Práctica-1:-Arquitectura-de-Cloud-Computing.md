@@ -54,3 +54,7 @@ Posteriormente añadimos un nodo Debug y comprobamos que se reciben correctament
 ![P1_Integracion_Open_Weather](https://github.com/user-attachments/assets/0447db28-7474-4a27-9195-d3621cacd3ce)
 
 ***
+
+# **5. Previsión de sensores/actuadores **
+
+![Sensores_actuadores_definitivos](https://github.com/user-attachments/assets/2611019c-89a0-4405-a26a-101202a262e4)
