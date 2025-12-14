@@ -12,11 +12,12 @@ _Nota: Aún no disponemos de los siguientes sensores: 1 x sensor lector RFID y 1
 ![fritzing_jorge](https://github.com/user-attachments/assets/5638ba4a-4a73-4b53-bb6c-242cf8d2303a)
 
 ### 2.1.1 PLB
+
 ![diseño_paola](https://github.com/user-attachments/assets/8cc2a8f0-e7cf-45d2-8a29-227bddb09b15)
 
-
-
 ### 2.1.1 JGA
+
+![Diseño_JGA](https://github.com/user-attachments/assets/fc300105-2cfa-4b84-ae5d-78e6d4425d5b)
 
 ## 2.2 Esquemático
 
@@ -31,6 +32,8 @@ squemático
 
 ### 2.2.3 JGA
 
+![esquema_javier](https://github.com/user-attachments/assets/198e4801-97f9-4e51-99cf-4f9a885fb271)
+
 
 ## 2.3 PCB
 
@@ -42,7 +45,9 @@ squemático
 
 ![pcb_paola](https://github.com/user-attachments/assets/a9b8a8e4-8d62-4ce8-b02c-c857f5bac525)
 
-
 ### 2.3.3 JGA
+
+![pcb_javier](https://github.com/user-attachments/assets/eb17745f-8493-430f-a4f7-9b0f50d8b0ad)
+
 
 
