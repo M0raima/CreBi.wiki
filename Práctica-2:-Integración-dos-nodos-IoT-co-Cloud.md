@@ -49,5 +49,17 @@ squemático
 
 ![pcb_javier](https://github.com/user-attachments/assets/eb17745f-8493-430f-a4f7-9b0f50d8b0ad)
 
+# 3. Nodos IoT reales
 
+### 3.1 JCHR
+
+![ESP32-S3 + 2 DHT11](https://github.com/user-attachments/assets/2210adde-8436-41eb-b628-fba573406caf)
+
+### 3.2 PLB
+
+![IMG_5533](https://github.com/user-attachments/assets/3818f8eb-e830-4429-9adb-7df47162c1d9)
+
+### 3.3 JGA
+
+![IMG-20251214-WA0004](https://github.com/user-attachments/assets/1680611f-1913-43a4-b59c-923d908f2d8d)
 
