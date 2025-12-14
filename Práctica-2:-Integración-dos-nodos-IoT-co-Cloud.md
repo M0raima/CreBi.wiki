@@ -66,4 +66,4 @@ squemático
 
 # 4. Código Arduino / FlowFuse
 
-En los directorios JCHR, PLB y JGA de GitHub se encuentra el código de Arduino con una implementación básica de la intercomunicación nodo IoT <-> Node-RED de cada uno de los nodos IoT diseñados, así como capturas de pantalla de FlowFuse con los datos recibidos de los nodos IoT y su interpretación. 
+En los directorios JCHR, PLB y JGA de GitHub se encuentra el código de Arduino con una implementación parcial de la intercomunicación nodo IoT <-> Node-RED de cada uno de los nodos IoT diseñados, así como capturas de pantalla de FlowFuse con los datos recibidos de los nodos IoT y su interpretación. 
