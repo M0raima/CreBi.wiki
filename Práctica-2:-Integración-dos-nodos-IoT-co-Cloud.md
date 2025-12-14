@@ -7,7 +7,7 @@ _Nota: Aún no disponemos de los siguientes sensores: 1 x sensor lector RFID y 1
 # 2. Fritzing.
 
 ## 2.1 Diseño
-### 2.1.1 JCR
+### 2.1.1 JCHR
 
 ![fritzing_jorge](https://github.com/user-attachments/assets/5638ba4a-4a73-4b53-bb6c-242cf8d2303a)
 
@@ -17,11 +17,22 @@ _Nota: Aún no disponemos de los siguientes sensores: 1 x sensor lector RFID y 1
 
 ## 2.2 Esquemático
 
-### 2.1.1 JCRH
+### 2.2.1 JCHR
+
 ![esquema_jorge](https://github.com/user-attachments/assets/d0a5cdbf-286f-4488-9b78-9f1a7a0a7f7b)
 squemático
 
-## 2.1 JCHR> PCB
+### 2.2.2 PLB
+
+### 2.2.3 JGA
+
+## 2.3 PCB
+
+### 2.3.1 JCHR
 ![pcb_jorge](https://github.com/user-attachments/assets/d6e271d6-d0bf-4aa3-a14a-ee4959d86451)
+
+### 2.3.2 PLB
+
+### 2.3.3 JGA
 
 
