@@ -2,3 +2,4 @@
 
 ![Sensores_asigandos](https://github.com/user-attachments/assets/961ae42d-49fc-44f8-b162-a9a6ea47d3ef)
 
+_Nota: Aún no disponemos de los siguientes sensores: 1 x sensor lector RFID y 1 x DHT11_
