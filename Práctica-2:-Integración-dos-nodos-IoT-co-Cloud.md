@@ -1,4 +1,4 @@
-# 1. Tabla de asignación de los sensores/actuadores dentro del grupo.
+# 1. Tabla de asignación de los sensores/actuadores:
 
 ![Sensores_asigandos](https://github.com/user-attachments/assets/961ae42d-49fc-44f8-b162-a9a6ea47d3ef)
 
