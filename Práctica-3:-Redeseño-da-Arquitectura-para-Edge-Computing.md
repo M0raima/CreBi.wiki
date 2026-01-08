@@ -18,6 +18,12 @@ Actualizamos la tabla de asignación de los sensores/actuadores eliminando el _l
 
 ![node_red_final](https://github.com/user-attachments/assets/c1b762e3-d423-4961-a9e9-97686a557447)
 
+## 3. Comunicación
+
+![comunicacion](https://github.com/user-attachments/assets/5e48b7d5-9964-4199-ba3c-d4d105ab4678)
+
+![comunicacion2](https://github.com/user-attachments/assets/f6bf9b5b-cffe-474e-9bcf-55e6c2c7c330)
+
 
 # 3. Dashboard
 
