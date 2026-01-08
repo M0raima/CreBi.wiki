@@ -13,3 +13,7 @@ Actualizamos la tabla de asignación de los sensores/actuadores eliminando el _l
 ![cliente_MQTT](https://github.com/user-attachments/assets/13ef014e-dfc1-4e2c-88fd-5c5d84098cda)
 
 ![node-red](https://github.com/user-attachments/assets/9ab9c138-8158-4537-bf07-dc96c9cc81cb)
+
+# 3. Dashboard
+
+![dashboard](https://github.com/user-attachments/assets/17c25e08-455e-4d28-9626-4c0b6ec2ad90)
