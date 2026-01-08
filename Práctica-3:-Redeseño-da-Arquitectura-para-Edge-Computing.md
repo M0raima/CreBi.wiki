@@ -17,3 +17,6 @@ Actualizamos la tabla de asignación de los sensores/actuadores eliminando el _l
 # 3. Dashboard
 
 ![dashboard](https://github.com/user-attachments/assets/17c25e08-455e-4d28-9626-4c0b6ec2ad90)
+
+
+![dashboard2](https://github.com/user-attachments/assets/57b081f4-8710-482f-8186-67d20b626910)
