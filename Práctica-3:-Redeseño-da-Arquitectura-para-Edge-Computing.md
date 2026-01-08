@@ -6,17 +6,21 @@ Actualizamos la tabla de asignación de los sensores/actuadores eliminando el _l
 # 2. Cloudlet
 ## 1. Mosquitto
 
-Instalación y pruebas de Mosquitto en el portátil con IP: 192.168.1.74
+Instalación y pruebas de Mosquitto en el portátil con IP: 192.168.1.74:
 
 ![IP_servidor](https://github.com/user-attachments/assets/373c306b-fd04-434f-b35d-39d493885251)
 
 ![mosquitto_local](https://github.com/user-attachments/assets/c2afd66f-0fd7-40b4-8d49-728c2f129fb5)
+
+Envío de mensajes de prueba desde otro nodo de la red y recepción desde Node-RED:
 
 ![cliente_MQTT](https://github.com/user-attachments/assets/13ef014e-dfc1-4e2c-88fd-5c5d84098cda)
 
 ![node-red](https://github.com/user-attachments/assets/9ab9c138-8158-4537-bf07-dc96c9cc81cb)
 
 ## 2. Node-RED
+
+Esquema implementado en Node-RED para la recogida de datos desde los sensores y gestión de los actuadores desde Node-RED:
 
 ![node_red_final](https://github.com/user-attachments/assets/c1b762e3-d423-4961-a9e9-97686a557447)
 
