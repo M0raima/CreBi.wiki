@@ -6,6 +6,8 @@ Actualizamos la tabla de asignación de los sensores/actuadores eliminando el _l
 # 2. Cloudlet
 ## 1. Mosquitto
 
+Instalación y pruebas de Mosquitto en el portátil con IP: 192.168.1.74
+
 ![IP_servidor](https://github.com/user-attachments/assets/373c306b-fd04-434f-b35d-39d493885251)
 
 ![mosquitto_local](https://github.com/user-attachments/assets/c2afd66f-0fd7-40b4-8d49-728c2f129fb5)
