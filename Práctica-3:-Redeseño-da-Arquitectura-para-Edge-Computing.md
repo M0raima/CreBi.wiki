@@ -24,6 +24,9 @@ Esquema implementado en Node-RED para la recogida de datos desde los sensores y 
 
 ![node_red_final](https://github.com/user-attachments/assets/c1b762e3-d423-4961-a9e9-97686a557447)
 
+![detalle_rele_ventilador](https://github.com/user-attachments/assets/b385c12b-eb07-43a1-bc2b-32f89b0d7fd9)
+
+
 ## 3. Comunicación
 
 ![comunicacion](https://github.com/user-attachments/assets/5e48b7d5-9964-4199-ba3c-d4d105ab4678)
