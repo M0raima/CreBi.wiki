@@ -5,7 +5,11 @@ Actualizamos la tabla de asignación de los sensores/actuadores eliminando el _l
 
 # 2. Cloudlet
 ## 1. Mosquitto
+
 ![IP_servidor](https://github.com/user-attachments/assets/373c306b-fd04-434f-b35d-39d493885251)
+
 ![mosquitto_local](https://github.com/user-attachments/assets/c2afd66f-0fd7-40b4-8d49-728c2f129fb5)
+
 ![cliente_MQTT](https://github.com/user-attachments/assets/13ef014e-dfc1-4e2c-88fd-5c5d84098cda)
+
 ![node-red](https://github.com/user-attachments/assets/9ab9c138-8158-4537-bf07-dc96c9cc81cb)
