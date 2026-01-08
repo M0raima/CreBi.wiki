@@ -14,6 +14,11 @@ Actualizamos la tabla de asignación de los sensores/actuadores eliminando el _l
 
 ![node-red](https://github.com/user-attachments/assets/9ab9c138-8158-4537-bf07-dc96c9cc81cb)
 
+## 2. Node-RED
+
+![node_red_final](https://github.com/user-attachments/assets/c1b762e3-d423-4961-a9e9-97686a557447)
+
+
 # 3. Dashboard
 
 ![dashboard](https://github.com/user-attachments/assets/17c25e08-455e-4d28-9626-4c0b6ec2ad90)
