@@ -42,6 +42,8 @@ Se establecen 2 topics para la comunicación entre los nodos IoT y Node-RED:
 
 # 3. Dashboard
 
+Dashboard para el control de los actuadores de los nodos IoT desde Node-RED, así como visualización de los parámetros registrados y parte de sus registros históricos.
+
 ![dashboard](https://github.com/user-attachments/assets/17c25e08-455e-4d28-9626-4c0b6ec2ad90)
 
 
