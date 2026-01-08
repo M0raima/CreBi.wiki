@@ -31,6 +31,10 @@ Detalle del actuador del relé del ventilador:
 
 ## 3. Comunicación
 
+Se establecen 2 topics para la comunicación entre los nodos IoT y Node-RED:
+* NAPIoT/P3_01 para la comunicación de los valores registrados por los sensores en los nodos IoT hacia Node-RED: Nodo IoT -> Node-RED.
+* NAPIoT/P3_02 para la gestión de los actuadores entre Node-RED y los nodos IoT: Node-RED -> Nodo IoT.
+
 ![comunicacion](https://github.com/user-attachments/assets/5e48b7d5-9964-4199-ba3c-d4d105ab4678)
 
 ![comunicacion2](https://github.com/user-attachments/assets/f6bf9b5b-cffe-474e-9bcf-55e6c2c7c330)
