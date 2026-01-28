@@ -56,9 +56,12 @@ Dashboard para el control de los actuadores de los nodos IoT desde Node-RED, as�
 
 # 4. Arduino
 
-En los directorios JCHR, PLB y JGA de GitHub se encuentra el código de Arduino con una implementación parcial de la intercomunicación nodo IoT <-> Node-RED de cada uno de los nodos IoT diseñados para la arquitectura del Edge Computing.
+En los directorios JCHR, PLB y JGA de GitHub se encuentra el código de Arduino con la implementación de la intercomunicación nodo IoT <-> Fog <-> Cloudlet de cada uno de los nodos IoT diseñados para la arquitectura de Edge Computing.
 
 # 5. Video 
 
-https://github.com/user-attachments/assets/6774fc1e-85e9-40d7-9e7c-b3cdf55c0435
+
+https://github.com/user-attachments/assets/35d4cff7-e6ea-47ff-b771-3a7d0c11ed9d
+
+
 
