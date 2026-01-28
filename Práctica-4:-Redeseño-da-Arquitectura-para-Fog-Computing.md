@@ -63,10 +63,19 @@ Activación del servo (1 = true) en el esp32_01 a solicitada desde esp32_02.
 Dashboard para el control de los actuadores de los nodos IoT desde Node-RED, así como visualización de los parámetros registrados y sus registros históricos.
 
 
-![dashboard](https://github.com/user-attachments/assets/17c25e08-455e-4d28-9626-4c0b6ec2ad90)
+![07](https://github.com/user-attachments/assets/f93638e2-ab25-412c-ba2c-41d26edd957f)
 
 
-![dashboard2](https://github.com/user-attachments/assets/57b081f4-8710-482f-8186-67d20b626910)
+![08](https://github.com/user-attachments/assets/4de46b05-fd83-414a-ba8b-0584e8416795)
+
+
+![09](https://github.com/user-attachments/assets/b3df2331-01a3-4f4c-8b7b-b31b4dba9769)
+
+
+
+
+
+
 
 # 4. Arduino
 
