@@ -62,8 +62,10 @@ Activación del servo (1 = true) en el esp32_01 a solicitada desde esp32_02.
 
 Dashboard para el control de los actuadores de los nodos IoT desde Node-RED, así como visualización de los parámetros registrados y sus registros históricos.
 
+Además se visualiza la ubicación física de los contenedores y posibles alertas sobre ellos.
 
-![07](https://github.com/user-attachments/assets/f93638e2-ab25-412c-ba2c-41d26edd957f)
+
+![07](https://github.com/user-attachments/assets/bc98cda0-5ca9-4daa-b7f6-36a73ffb750c)
 
 
 ![08](https://github.com/user-attachments/assets/4de46b05-fd83-414a-ba8b-0584e8416795)
