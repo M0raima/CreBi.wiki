@@ -1,3 +1,7 @@
+# 1. Arquitectura implementada
+
+![05](https://github.com/user-attachments/assets/bf84b1b4-5f3f-46b4-a36c-44434c1889a4)
+
 # 2. Fog Computing: Rasperry Pi 5
 ## 1. Mosquitto
 
@@ -10,7 +14,7 @@ Instalación y pruebas de Mosquitto en la Rasperry Pi con IP: 192.168.1.90:
 ![02](https://github.com/user-attachments/assets/442b1125-0402-46a7-b918-27c75f394ea5)
 
 Configuración de Mosquitto para aplicar replicación entre brokers (Fog -> Cloudlet) y así mantener los dashboards actualizados aunque solamente se publique en el broker MQTT del Fog, así se evita una sobrecarga de envíos en los ESP32-S3.
-Se aplica la misma técnica entre el broker del Cloudlet y el broker del Cloud (FlowFuse). 
+Se podría la misma técnica entre el broker del Cloudlet y el broker del Cloud (FlowFuse). 
 
 
 ## 2. Node-RED
@@ -22,6 +26,11 @@ Esquema implementado en Node-RED para la recogida de datos desde los sensores y 
 Detalle del actuador del relé del ventilador:
 
 ![detalle_rele_ventilador](https://github.com/user-attachments/assets/b385c12b-eb07-43a1-bc2b-32f89b0d7fd9)
+
+Comunicación de los sensores con el Fog (192.168.1.74) y replicación de la información en el Cloudlet (192.168.1.90):
+
+
+![04](https://github.com/user-attachments/assets/d1af8657-455d-43d8-a2e4-83d3e096da43)
 
 
 ## 3. Comunicación
@@ -48,3 +57,8 @@ Dashboard para el control de los actuadores de los nodos IoT desde Node-RED, as�
 # 4. Arduino
 
 En los directorios JCHR, PLB y JGA de GitHub se encuentra el código de Arduino con una implementación parcial de la intercomunicación nodo IoT <-> Node-RED de cada uno de los nodos IoT diseñados para la arquitectura del Edge Computing.
+
+# 5. Video 
+
+https://github.com/user-attachments/assets/6774fc1e-85e9-40d7-9e7c-b3cdf55c0435
+
