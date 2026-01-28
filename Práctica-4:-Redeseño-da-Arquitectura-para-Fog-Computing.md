@@ -41,15 +41,21 @@ Se establecen 2 topics para la comunicación entre los nodos IoT y Node-RED:
 * NAPIoT/P3_02 para la gestión de los actuadores entre Node-RED y los nodos IoT: Node-RED -> Nodo IoT así como para la comunicación de los nodos IoT entre sí para la activación de actuadores de los que no disponen. Se implementan técnicas básicas de identificación del paquete de origen para evitar realimentaciones de mensajes MQTT.
 
 Ejemplo de activación desde el dashboard:
+
 _{ "type":"cmd", "cmd_id":"123", "src":"dashboard", "dst":"esp32_01", "act":"servo", "value":1 }_
+
 Activación del servo (1 = true) en el esp32_01 solicitada desde dashboard.
 
 Ejemplo de respuesta a la ejecución:
+
 _{ "type":"ack", "cmd_id":"123", "src":"esp32_01", "dst":"dashboard", "act":"servo", "value":1 }_
+
 Confirmación de la activación del servo en esp32_01 enviada desde esp32_01 con destino al dashboard.
 
 Ejemplo de activación del actuador servo de esp32_01 desde esp32_03:
+
 _{ "type":"cmd", "cmd_id":"125", "src":"esp32_02", "dst":"esp32_01", "act":"servo", "value":1 }_
+
 Activación del servo (1 = true) en el esp32_01 a solicitada desde esp32_02.
 
 # 3. Dashboard
