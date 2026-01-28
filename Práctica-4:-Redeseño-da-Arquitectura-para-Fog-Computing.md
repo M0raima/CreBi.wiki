@@ -13,15 +13,16 @@ Instalación y pruebas de Mosquitto en la Rasperry Pi con IP: 192.168.1.90:
 
 ![02](https://github.com/user-attachments/assets/442b1125-0402-46a7-b918-27c75f394ea5)
 
-Configuración de Mosquitto para aplicar replicación entre brokers (Fog -> Cloudlet) y así mantener los dashboards actualizados aunque solamente se publique en el broker MQTT del Fog, así se evita una sobrecarga de envíos en los ESP32-S3.
+Configuración de Mosquitto para aplicar replicación entre brokers (Fog (192.168.1.90) -> Cloudlet (192.168.1.74)) y así mantener los dashboards actualizados aunque solamente se publique en el broker MQTT del Fog, así se evita una sobrecarga de envíos en los ESP32-S3.
 Se podría la misma técnica entre el broker del Cloudlet y el broker del Cloud (FlowFuse). 
 
 
 ## 2. Node-RED
 
-Esquema implementado en Node-RED para la recogida de datos desde los sensores y gestión de los actuadores desde Node-RED:
+Esquema implementado en Node-RED del Fog y Cloudlet para la recogida de datos desde los sensores y gestión de los actuadores desde Node-RED:
 
-![node_red_final](https://github.com/user-attachments/assets/c1b762e3-d423-4961-a9e9-97686a557447)
+![06](https://github.com/user-attachments/assets/b4da02e2-8a37-4d3c-9ab8-2df24ad3dd7a)
+
 
 Detalle del actuador del relé del ventilador:
 
@@ -36,17 +37,24 @@ Comunicación de los sensores con el Fog (192.168.1.74) y replicación de la inf
 ## 3. Comunicación
 
 Se establecen 2 topics para la comunicación entre los nodos IoT y Node-RED:
-* NAPIoT/P3_01 para la comunicación de los valores registrados por los sensores en los nodos IoT hacia Node-RED: Nodo IoT -> Node-RED.
-* NAPIoT/P3_02 para la gestión de los actuadores entre Node-RED y los nodos IoT: Node-RED -> Nodo IoT.
+* NAPIoT/P3_01 para la comunicación de los valores registrados por los sensores en los nodos IoT hacia Node-RED: Nodo IoT -> Node-RED Fog.
+* NAPIoT/P3_02 para la gestión de los actuadores entre Node-RED y los nodos IoT: Node-RED -> Nodo IoT así como para la comunicación de los nodos IoT entre sí para la activación de actuadores de los que no disponen. Se implementan técnicas básicas de identificación del paquete de origen para evitar realimentaciones de mensajes MQTT.
 
-![comunicacion](https://github.com/user-attachments/assets/5e48b7d5-9964-4199-ba3c-d4d105ab4678)
+Ejemplo de activación desde el dashboard:
+_{ "type":"cmd", "cmd_id":"123", "src":"dashboard", "dst":"esp32_01", "act":"servo", "value":1 }_
+Activación del servo (1 = true) en el esp32_01 solicitada desde dashboard.
 
-![comunicacion2](https://github.com/user-attachments/assets/f6bf9b5b-cffe-474e-9bcf-55e6c2c7c330)
+Ejemplo de respuesta a la ejecución:
+_{ "type":"ack", "cmd_id":"123", "src":"esp32_01", "dst":"dashboard", "act":"servo", "value":1 }_
+Confirmación de la activación del servo en esp32_01 enviada desde esp32_01 con destino al dashboard.
 
+Ejemplo de activación del actuador servo de esp32_01 desde esp32_03:
+_{ "type":"cmd", "cmd_id":"125", "src":"esp32_02", "dst":"esp32_01", "act":"servo", "value":1 }_
+Activación del servo (1 = true) en el esp32_01 a solicitada desde esp32_02.
 
 # 3. Dashboard
 
-Dashboard para el control de los actuadores de los nodos IoT desde Node-RED, así como visualización de los parámetros registrados y parte de sus registros históricos.
+Dashboard para el control de los actuadores de los nodos IoT desde Node-RED, así como visualización de los parámetros registrados y sus registros históricos.
 
 
 ![dashboard](https://github.com/user-attachments/assets/17c25e08-455e-4d28-9626-4c0b6ec2ad90)
