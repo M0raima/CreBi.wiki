@@ -1,1 +1,51 @@
-xx
+# 2. Fog Computing: Rasperry Pi 5
+## 1. Mosquitto
+
+Instalación y pruebas de Mosquitto en la Rasperry Pi con IP: 192.168.1.90:
+
+![00](https://github.com/user-attachments/assets/d990994c-9fa2-4097-addb-9f449ae4d99b)
+
+
+![mosquitto_local](https://github.com/user-attachments/assets/c2afd66f-0fd7-40b4-8d49-728c2f129fb5)
+
+Envío de mensajes de prueba desde otro nodo de la red y recepción desde Node-RED:
+
+![cliente_MQTT](https://github.com/user-attachments/assets/13ef014e-dfc1-4e2c-88fd-5c5d84098cda)
+
+![node-red](https://github.com/user-attachments/assets/9ab9c138-8158-4537-bf07-dc96c9cc81cb)
+
+## 2. Node-RED
+
+Esquema implementado en Node-RED para la recogida de datos desde los sensores y gestión de los actuadores desde Node-RED:
+
+![node_red_final](https://github.com/user-attachments/assets/c1b762e3-d423-4961-a9e9-97686a557447)
+
+Detalle del actuador del relé del ventilador:
+
+![detalle_rele_ventilador](https://github.com/user-attachments/assets/b385c12b-eb07-43a1-bc2b-32f89b0d7fd9)
+
+
+## 3. Comunicación
+
+Se establecen 2 topics para la comunicación entre los nodos IoT y Node-RED:
+* NAPIoT/P3_01 para la comunicación de los valores registrados por los sensores en los nodos IoT hacia Node-RED: Nodo IoT -> Node-RED.
+* NAPIoT/P3_02 para la gestión de los actuadores entre Node-RED y los nodos IoT: Node-RED -> Nodo IoT.
+
+![comunicacion](https://github.com/user-attachments/assets/5e48b7d5-9964-4199-ba3c-d4d105ab4678)
+
+![comunicacion2](https://github.com/user-attachments/assets/f6bf9b5b-cffe-474e-9bcf-55e6c2c7c330)
+
+
+# 3. Dashboard
+
+Dashboard para el control de los actuadores de los nodos IoT desde Node-RED, así como visualización de los parámetros registrados y parte de sus registros históricos.
+
+
+![dashboard](https://github.com/user-attachments/assets/17c25e08-455e-4d28-9626-4c0b6ec2ad90)
+
+
+![dashboard2](https://github.com/user-attachments/assets/57b081f4-8710-482f-8186-67d20b626910)
+
+# 4. Arduino
+
+En los directorios JCHR, PLB y JGA de GitHub se encuentra el código de Arduino con una implementación parcial de la intercomunicación nodo IoT <-> Node-RED de cada uno de los nodos IoT diseñados para la arquitectura del Edge Computing.
