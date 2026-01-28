@@ -9,7 +9,8 @@ Instalación y pruebas de Mosquitto en la Rasperry Pi con IP: 192.168.1.90:
 
 ![02](https://github.com/user-attachments/assets/442b1125-0402-46a7-b918-27c75f394ea5)
 
-Configuración de mosquitto para aplicar replicación entre brokers (Fog -> Cloudlet) y así mantener los dashboards actualizados.
+Configuración de Mosquitto para aplicar replicación entre brokers (Fog -> Cloudlet) y así mantener los dashboards actualizados aunque solamente se publique en el broker MQTT del Fog, así se evita una sobrecarga de envíos en los ESP32-S3.
+Se aplica la misma técnica entre el broker del Cloudlet y el broker del Cloud (FlowFuse). 
 
 
 ## 2. Node-RED
