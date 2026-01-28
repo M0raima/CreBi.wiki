@@ -5,14 +5,12 @@ Instalación y pruebas de Mosquitto en la Rasperry Pi con IP: 192.168.1.90:
 
 ![00](https://github.com/user-attachments/assets/d990994c-9fa2-4097-addb-9f449ae4d99b)
 
+![01](https://github.com/user-attachments/assets/65d3765a-18f2-47ad-bc70-bcf1d9c4a8a0)
 
-![mosquitto_local](https://github.com/user-attachments/assets/c2afd66f-0fd7-40b4-8d49-728c2f129fb5)
+![02](https://github.com/user-attachments/assets/442b1125-0402-46a7-b918-27c75f394ea5)
 
-Envío de mensajes de prueba desde otro nodo de la red y recepción desde Node-RED:
+Configuración de mosquitto para aplicar replicación entre brokers (Fog -> Cloudlet) y así mantener los dashboards actualizados.
 
-![cliente_MQTT](https://github.com/user-attachments/assets/13ef014e-dfc1-4e2c-88fd-5c5d84098cda)
-
-![node-red](https://github.com/user-attachments/assets/9ab9c138-8158-4537-bf07-dc96c9cc81cb)
 
 ## 2. Node-RED
 
